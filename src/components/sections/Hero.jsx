@@ -70,9 +70,9 @@ export default function Hero() {
                 <Download className="w-4 h-4 text-[#00E5FF] group-hover:-translate-y-1 transition-transform" />
               </button>
 
-              <button className="p-3 glass-card rounded-lg hover:bg-white/10 transition-colors group cursor-pointer">
+              <a href="mailto:hero2zero786@gmail.com" className="p-3 glass-card rounded-lg hover:bg-white/10 transition-colors group cursor-pointer">
                  <Mail className="w-5 h-5 text-gray-300 group-hover:text-[#4F8CFF] transition-colors" />
-              </button>
+              </a>
             </motion.div>
           </motion.div>
 

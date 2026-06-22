@@ -46,33 +46,33 @@ export default function Contact() {
             className="w-full lg:w-1/3 space-y-6"
           >
             <div className="glass-card p-8 rounded-3xl border border-white/5 h-full flex flex-col justify-center space-y-8">
-              <a href="mailto:hello@example.com" className="flex items-center gap-4 group">
+              <a href="mailto:hero2zero786@gmail.com" className="flex items-center gap-4 group">
                 <div className="w-12 h-12 rounded-full bg-white/5 flex items-center justify-center border border-white/10 group-hover:border-[#00E5FF]/50 transition-colors">
                   <Mail className="w-5 h-5 text-gray-400 group-hover:text-[#00E5FF] transition-colors" />
                 </div>
                 <div>
                   <p className="text-xs text-gray-500 uppercase tracking-widest font-space">Email</p>
-                  <p className="text-gray-200 group-hover:text-white transition-colors">hello@example.com</p>
+                  <p className="text-gray-200 group-hover:text-white transition-colors">hero2zero786@gmail.com</p>
                 </div>
               </a>
               
-              <a href="#" className="flex items-center gap-4 group">
+              <a href="https://github.com/LogicLoop0803" target="_blank" rel="noopener noreferrer" className="flex items-center gap-4 group">
                 <div className="w-12 h-12 rounded-full bg-white/5 flex items-center justify-center border border-white/10 group-hover:border-[#00E5FF]/50 transition-colors">
                   <GithubIcon className="w-5 h-5 text-gray-400 group-hover:text-[#00E5FF] transition-colors" />
                 </div>
                 <div>
                   <p className="text-xs text-gray-500 uppercase tracking-widest font-space">GitHub</p>
-                  <p className="text-gray-200 group-hover:text-white transition-colors">@mohammadmustafa</p>
+                  <p className="text-gray-200 group-hover:text-white transition-colors">LogicLoop0803</p>
                 </div>
               </a>
 
-              <a href="#" className="flex items-center gap-4 group">
+              <a href="https://www.linkedin.com/in/mohd-mustafa-b45270365/" target="_blank" rel="noopener noreferrer" className="flex items-center gap-4 group">
                 <div className="w-12 h-12 rounded-full bg-white/5 flex items-center justify-center border border-white/10 group-hover:border-[#00E5FF]/50 transition-colors">
                   <LinkedinIcon className="w-5 h-5 text-gray-400 group-hover:text-[#00E5FF] transition-colors" />
                 </div>
                 <div>
                   <p className="text-xs text-gray-500 uppercase tracking-widest font-space">LinkedIn</p>
-                  <p className="text-gray-200 group-hover:text-white transition-colors">/in/mohammadmustafa</p>
+                  <p className="text-gray-200 group-hover:text-white transition-colors">Mohd Mustafa</p>
                 </div>
               </a>
             </div>
